@@ -1,6 +1,6 @@
 cask "notch-usage" do
-  version "0.6.9-preview"
-  sha256 "efab9af240e07ba2b28b95424ee4173b9e891a7c85c7275121490524b515b2f2"
+  version "0.6.10-preview"
+  sha256 "61b56b842baf8d23903408ab0ecf2732abc2b2457759f61ccbdd13bae129b8ee"
 
   url "https://github.com/florentmaille/Notch-Usage/releases/download/v#{version}/NotchUsage-#{version}.zip"
   name "Notch Usage"
